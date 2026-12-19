@@ -1,3 +1,0 @@
-{
-  binExtract = import ./binExtract.nix;
-}
